@@ -1,0 +1,11 @@
+# Keep local sources, raw essay, handoff, and internal snapshots out of public Pages repo
+essay_raw_*.md
+HANDOFF.md
+data_snapshot/
+assets/
+data.js
+styles.css
+app.js
+bundle.py
+__pycache__/
+*.pyc
